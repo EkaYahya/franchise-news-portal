@@ -1,6 +1,6 @@
 # Worker berita lokal
 
-Worker hanya mengirim draf. Admin memeriksa dan menerbitkan lewat menu Draf berita. Sumber yang diambil adalah berita aktual dalam tujuh hari terakhir berdasarkan zona waktu Asia/Jakarta, dengan maksimal tiga draf per hari di server. Tanggal sumber asli dipertahankan dan sumber yang sudah diproses dilewati. Jika tidak ada sumber layak, worker tidak membuat berita.
+Worker mengirim draf ke server, lalu server langsung menjadwalkannya tayang di slot kosong mulai besok (08.00, 12.00, 16.00 WIB; atur lewat `NEWS_AUTO_SCHEDULE` dan `NEWS_AUTO_SLOTS` di `includes/news.php`). Admin dapat memeriksa, mengedit, atau membatalkannya dari tab Terjadwal sebelum tayang. Panduan lengkap ada di [README utama](../README.md#worker-ai). Sumber yang diambil adalah berita aktual dalam tujuh hari terakhir berdasarkan zona waktu Asia/Jakarta, dengan maksimal tiga draf per hari di server. Tanggal sumber asli dipertahankan dan sumber yang sudah diproses dilewati. Jika tidak ada sumber layak, worker tidak membuat berita.
 
 Niche editorial adalah waralaba usaha dan kemitraan bisnis. Pencarian, artikel sumber, hasil AI, dan pengiriman draf menyaring franchise film, game, serial, anime, komik, dan hiburan.
 
