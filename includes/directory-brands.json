@@ -1,0 +1,162 @@
+[
+    {
+        "name": "Alfamart",
+        "slug": "alfamart",
+        "type": "Franchise"
+    },
+    {
+        "name": "Barberpedia",
+        "slug": "barberpedia",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "C3 Car Care Center",
+        "slug": "c3-car-care-center",
+        "type": "Franchise"
+    },
+    {
+        "name": "Es Teler 77",
+        "slug": "es-teler-77",
+        "type": "Master franchise"
+    },
+    {
+        "name": "Fore Coffee",
+        "slug": "fore-coffee",
+        "type": ""
+    },
+    {
+        "name": "Haus!",
+        "slug": "haus",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Hey! Kafe",
+        "slug": "hey-kafe",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Indomaret",
+        "slug": "indomaret",
+        "type": "Franchise"
+    },
+    {
+        "name": "Ion Laundry",
+        "slug": "ion-laundry",
+        "type": "Franchise"
+    },
+    {
+        "name": "Janji Jiwa",
+        "slug": "janji-jiwa",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Juara Bahari",
+        "slug": "juara-bahari",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Kebab Turki Baba Rafi",
+        "slug": "kebab-turki-baba-rafi",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Kharisma Bahari",
+        "slug": "kharisma-bahari",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Kopi Kenangan",
+        "slug": "kopi-kenangan",
+        "type": ""
+    },
+    {
+        "name": "Kopi Kulo",
+        "slug": "kopi-kulo",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Kopi Menteng",
+        "slug": "kopi-menteng",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Kopi Soe",
+        "slug": "kopi-soe",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Laundrypedia",
+        "slug": "laundrypedia",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Mie Gacoan",
+        "slug": "mie-gacoan",
+        "type": "Bukan franchise"
+    },
+    {
+        "name": "Minang Sepakat",
+        "slug": "minang-sepakat",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Mr. Klin",
+        "slug": "mr-klin",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Robotic Carwash",
+        "slug": "robotic-carwash",
+        "type": "Franchise"
+    },
+    {
+        "name": "Rocket Chicken",
+        "slug": "rocket-chicken",
+        "type": "Franchise"
+    },
+    {
+        "name": "Sambal Bakar Foodbank",
+        "slug": "sambal-bakar-foodbank",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Sate Nusantara",
+        "slug": "sate-nusantara",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Scudetto Carwash",
+        "slug": "scudetto-carwash",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Smartfolks Coffee",
+        "slug": "smartfolks-coffee",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Street Boba",
+        "slug": "street-boba",
+        "type": "Lisensi"
+    },
+    {
+        "name": "Teman Nongkrong",
+        "slug": "teman-nongkrong",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Toko Kopi Tuku",
+        "slug": "toko-kopi-tuku",
+        "type": "Bukan franchise"
+    },
+    {
+        "name": "Waroeng Pak Muh",
+        "slug": "waroeng-pak-muh",
+        "type": "Kemitraan"
+    },
+    {
+        "name": "Washteria",
+        "slug": "washteria",
+        "type": "Kemitraan"
+    }
+]

@@ -1,0 +1,8 @@
+{
+  "intake_url": "https://seputarfranchise.com/api/news-draft.php",
+  "intake_token": "",
+  "model_url": "http://127.0.0.1:1234/v1",
+  "model_key": "qwen3-8b",
+  "fallback_models": ["qwen3.5-9b", "qwen3-4b"],
+  "model_id": "sf-news-writer"
+}

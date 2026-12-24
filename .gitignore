@@ -1,0 +1,17 @@
+# Kredensial & konfigurasi lokal (jangan pernah di-commit)
+config.local.php
+worker-berita/config.local.json
+worker-berita/config.local.dev.json
+
+# Foto upload (konten produksi), kecuali proteksinya
+assets/uploads/*
+!assets/uploads/.htaccess
+
+# Artefak
+*.zip
+*.log
+error_log
+__pycache__/
+*.pyc
+worker-berita/logs/
+.vscode/
